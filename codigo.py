@@ -1,4 +1,4 @@
-nombre =" Daniel"
+nombre =" Compadre"
 apellido = "Reina"
 
 Saludo = "Hola " + nombre + " " + apellido + " Como estas?"
