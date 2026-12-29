@@ -1,5 +1,5 @@
 nombre =" Compadre"
-apellido = "Reina"
+apellido = "Cambio letal"
 
 Saludo = "Hola " + nombre + " " + apellido + " Como estas?"
 
